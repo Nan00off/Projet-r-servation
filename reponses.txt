@@ -1,0 +1,31 @@
+Questionnaire Git
+
+1- La commande git checkout -b nom_de_la_branche permet de créer une branche et s'y placer en une seule fois.
+
+
+2- Les 3 zones de Git dans l'ordre du cycle d'un fichier sont :
+Working directory -> Staging area -> Dépôt local (repository, dossier .git)
+
+3- En cas de conflit de fusion, git insère :
+   <<<<<<< HEAD
+   =======
+   >>>>>>> nom_de_la_branche
+
+4- La commande git merge --abort annule une fusion en cours qui a provoqué des conflits et remet le dépôt dans l'état d'avant le merge.
+
+5- git restore --staged fichier permet de retirer un fichier de la zone d'attente sans l'effacer du disque.
+   
+6- Pour renommer ou déplacer un fichier suivi en conservant l'historique, on utilise :
+   git mv ancien_nom nouveau_nom
+
+7- La commande .gitignore liste les fichiers et dossiers que Git doit ignorer par exemple des données sensibles comme les données banquaires de clients où bien les mot de passes administrateurs.
+
+8- Voir les différences :
+   - Working directory vs zone d'attente : git diff
+   - Zone d'attente vs dernier commit : git diff --staged
+
+9-  Avec des commits plus fréquents et plus petits, l'historique est plus lisible et il est plus facile de cibler un problème et d'annuler un changement précis sans perdre le reste.
+Les relectures de code sont donc bien plus simples et chaque commit est un point de sauvegarde.
+
+10- La première fois qu'on veut pousser une branche locale et en définir le suivi (upstream), on utilise la commande :
+    git push -u origin nom_de_la_branche
