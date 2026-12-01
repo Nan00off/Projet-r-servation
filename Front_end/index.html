@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le Refuge - Réservation express</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <p class="logo">Le Refuge</p>
+    </header>
+
+    <main>
+        <section class="carte">
+            <h1 id="titre">Réservez votre séjour au Refuge</h1>
+
+            <h2>1. Choisis ton hébergement</h2>
+            <div class="choix">
+                <button id="dortoir">Dortoir</button>
+                <button id="chambre">Chambre</button>
+                <button id="chalet">Chalet</button>
+            </div>
+            <p>Hébergement : <strong id="hebergement">Dortoir</strong> — <span id="prix-nuit">25</span> € la nuit</p>
+
+            <h2>2. Choisis la durée</h2>
+            <div class="compteur">
+                <button id="moins">−</button>
+                <span id="nuits">1</span> nuit(s)
+                <button id="plus">+</button>
+            </div>
+            <p id="alerte"></p>
+
+            <p class="total">Total : <span id="prix">25</span> €</p>
+            <p id="message"></p>
+
+            <button id="reserver">Réserver</button>
+
+            <div class="recap">
+                <p>Réservations : <span id="nb-reservations">0</span></p>
+                <p>Cumul : <span id="cumul">0</span> €</p>
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>
